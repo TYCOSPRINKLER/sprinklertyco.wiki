@@ -1,0 +1,3 @@
+
+Bạn đang cần tìm đầu sprinkler bảo vệ ngoài trời? Bạn mong muốn tìm được sprinkler có cơ chế kích hoạt tự động nhưng đáp ứng được nhu cầu trên. An Phát xin gợi ý đến bạn sprinkler thuộc dòng SW. Dòng sản phẩm này có 2 model đáp ứng lắp hướng xuống hoặc lắp ngang bảo vệ tốt cho kính xây dựng ở các tầng. Nó cũng có thể bảo vệ ngoài trời như một đầu phun hở chống cháy lan rất hiệu quả. Hiện tại ngoài đầu phun hở issue thì khách hàng đã có thêm lựa chọn chuyên dụng cho chống cháy lan rồi.
+https://vk.com/sprinklertyco
