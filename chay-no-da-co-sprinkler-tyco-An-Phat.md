@@ -1,0 +1,3 @@
+
+Các công ty, nhà máy, xí nghiệp là những khu vực dễ xảy ra cháy nổ bởi đây là nơi tập chung nhiều người, nhiều máy móc công nghiệp. Chỉ một hành động nhỏ như quên rút điện, gạt tàn thuốc lung tung cũng có thể dẫn đến một vụ hỏa hoạn nghiêm trọng. Chính vậy mà một hệ thống PCCC đối với những khu vực này là điều cần thiết. Ngoài những khu vực đặc thù như phòng máy chủ, phòng điều khiển… thì đại đa số các nơi khác đều có thể sử dụng hệ thống chữa cháy nước tự động với những đầu sprinkler có khả năng tự kích hoạt xả nước khi có cháy. Tìm hiểu ngay về hệ thống sprinkler để trang bị cho công trình của bạn ngay hôm nay.
+https://www.scoop.it/t/dau-phun-chua-chay-sprinkler-tyco
