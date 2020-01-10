@@ -1,0 +1,5 @@
+Trên thị trường hiện nay có rất nhiều dòng sản phẩm đầu phun sprinkler tyco, nhưng lựa chọn như thế nào cho hợp lý với căn nhà mới là điều quan trọng. Từ cấu tạo đến lượng xả nước, tất cả đều phải chính xác thì những tác dụng của đầu phun sprinkler mới có thể phát huy hết tác dụng của nó. Với thiết kế hiện đại và tác dụng ưu việt, hệ thống chữa cháy tự động sprinkler dần chiếm được lòng tin khách hàng và được sử dụng phổ biến rộng rãi nhất cả nước. Chất lượng cao, uy tín là những điều mà An Phát đưa lên đầu tiên khi phục vụ khách hàng bằng cách tạo ra những sản phẩm chất lượng theo quy chuẩn. Đảm bảo đầu phun sprinkler sẽ tự động cung cấp nước một cách tốt nhất khi không may xảy ra sự cố.
+
+Xem thêm: https://bankinhdauphunsprinklerluuluongapluc.weebly.com/blog/ap-luc-dau-phun-sprinkler
+
+![dau phun sprinkler](https://i.imgur.com/QtewUY5.jpg)
