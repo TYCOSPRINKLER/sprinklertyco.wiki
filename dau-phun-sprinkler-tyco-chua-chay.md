@@ -1,0 +1,5 @@
+Công trình chung cư cao cấp dù cho có nội thất hiện đại, thang máy tốc độ cao, view đẹp...vẫn chưa thể hoàn hảo nếu thiếu hê thống chữa cháy tự động sprinkler. Việc trang bị hệ thống sprinkler không chỉ đảm bảo an toàn cháy nổ cho các khu dân cư theo đúng quy định nhà nước, mà còn làm tăng giá trị công trình lên đáng kể. Có thể nói ngày nay hoả hoạn là một trong những rủi ro tiềm ẩn và gây ra hậu quả nặng nề cả về tài sản lẫn tính mạng con người. Đã có nhiều vụ cháy chung cư xảy ra với nhiều cấp độ lớn nhỏ trên khắp cả nước. Do đó trang bị hệ thống đầu phun sprinkler là vấn đề cần thiết sánh ngang với hệ thống điện trong mỗi công trình.
+
+[https://hethongbaochayphongchuachayanphat.blogspot.com/2019/11/bao-gia-dau-phun-sprinkler-tyco-dau-phun-nuoc-bao-chua-chay-an-phat.html](https://hethongbaochayphongchuachayanphat.blogspot.com/2019/11/bao-gia-dau-phun-sprinkler-tyco-dau-phun-nuoc-bao-chua-chay-an-phat.html)
+
+![](https://i.imgur.com/yZdXvpn.png)
