@@ -1,0 +1,5 @@
+Gần đây đã xảy ra nhiều vụ cháy tại bãi đổ xe với nguyên nhân hy hữu như việc xe để trong bãi bốc cháy, hoặc khu vực sạc xe đạp điện bốc cháy bất ngờ... Với các khu trung tâm thương mại, chung cư, cao ốc văn phòng...thì bãi giữ xe ngay dưới tầng hầm là một tiện ích tuyệt vời. Bởi tại các khu vực thành thị, nhất là tại thành phố Hồ Chí Minh chi phí gửi xe bên ngoài khá đắt đỏ, trong một số trường hợp bãi xe ngoài sẽ cách xa công ty. Tuy nhiên tiện ích đó sẽ trở thành rủi ro nếu bãi đỗ xe không được trang bị hệ thống chữa cháy tự động. Xe cộ luôn có nhiên liệu dễ bắt lửa bên trong, do đó việc lắp đặt hệ thống chữa cháy tự động bằng bọt foam, hoặc khí chữa cháy là vô cùng cần thiết để ngăn chặn thiệt hại có thể xảy ra.
+
+[https://hethongbaochayphongchuachayanphat.weebly.com/home/bao-gia-dau-phun-sprinkler-tyco-dau-phun-nuoc-chua-chay-chinh-hang-an-phat](https://hethongbaochayphongchuachayanphat.weebly.com/home/bao-gia-dau-phun-sprinkler-tyco-dau-phun-nuoc-chua-chay-chinh-hang-an-phat)
+
+![dau phun sprinkler](https://i.imgur.com/8F8OeOB.png)
