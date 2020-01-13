@@ -1,0 +1,5 @@
+Việc sắp xếp vật dụng trong nhà ở cũng khiến đám cháy lớn hơn. Các vật dụng dễ bắt cháy thường không được sắp xếp tách biệt với hệ thống điện và các vật dụng sử dụng điện, dụng cụ tạo lửa. Cục phòng cháy chữa cháy có khuyến cáo người dân nên nâng cao ý thức trong việc phòng chống cháy nổ. Bên cạnh đó là tự nguyện trang bị đầu phun sprinkler tyco để có thể cấp cứu kịp thời trong tình trạng đám cháy chỉ mới nhen nhúm. Chuẩn bị không thừa vì hỏa hoạn có thể xảy ra ở bất cứ đâu, bất cứ lúc nào.
+
+[https://hethongbaochayphongchuachayanphat.weebly.com/home/he-thong-chua-chay-sprinkler-la-gi-tieu-chuan-thiet-ke-dau-phun-sprinkler](https://hethongbaochayphongchuachayanphat.weebly.com/home/he-thong-chua-chay-sprinkler-la-gi-tieu-chuan-thiet-ke-dau-phun-sprinkler)
+
+![](https://i.imgur.com/7FQ5Rn4.jpg?1)
